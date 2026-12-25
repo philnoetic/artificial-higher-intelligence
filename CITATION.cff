@@ -1,0 +1,32 @@
+cff-version: 1.2.0
+message: "Use the concept DOI below for the AHI framework. For a specific edition, cite its version DOI."
+title: "Artificial Higher Intelligence: Towards Higher, Durable Values"
+authors:
+  - family-names: Mrigank
+    given-names: Swet
+    orcid: "https://orcid.org/0009-0007-1586-6711"
+license: CC-BY-4.0
+keywords:
+  - AI ethics
+  - AI Safety
+  - AI Alignment
+  - AI governance
+  - computational aesthetics
+  - durable alignment
+  - reinforcement learning from human feedback
+  - prompt injection
+doi: "10.5281/zenodo.23195011"
+date-released: "2026-11-18"
+url: "https://doi.org/10.5281/zenodo.23195011"
+preferred-citation:
+  type: generic
+  title: "Artificial Higher Intelligence: Towards Higher, Durable Values"
+  authors:
+    - family-names: Mrigank
+      given-names: Swet
+      orcid: "https://orcid.org/0009-0007-1586-6711"
+  publisher:
+    name: Zenodo
+  year: 2026
+  doi: "10.5281/zenodo.23195011"
+  url: "https://doi.org/10.5281/zenodo.23195011"
